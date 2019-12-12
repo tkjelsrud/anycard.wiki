@@ -20,4 +20,4 @@ Welcome to the anycard wiki!
 
 5. Ability to create a game (1 page)
 
-6. Ability to join a game, ability to see other participants, chat bouble
+6. Ability to join a game, ability to see other participants, chat bouble, inactivity/drop off indicator
