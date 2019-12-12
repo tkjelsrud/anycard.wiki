@@ -17,3 +17,7 @@ Welcome to the anycard wiki!
 3. Ability to stop people adding or changing elements (master)
 
 4. Ability to select a new master (anyone, +1 agree)
+
+5. Ability to create a game (1 page)
+
+6. Ability to join a game, ability to see other participants, chat bouble
