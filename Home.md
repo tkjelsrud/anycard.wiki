@@ -4,7 +4,7 @@ Welcome to the anycard wiki!
 
 2. Ability to add elements to the page (anyone)
 
-2a. Dice
+2.1. Dice
 
 2b. Textbox
 
